@@ -530,6 +530,16 @@
       "minutes": 14,
       "date": "2026-11-28",
       "featured": true
+    },
+    {
+      "slug": "ge-profile-opal-mini-color-variants-same-machine",
+      "title": "GE's Own Listing Disagrees With Itself: 36 lbs or 34 lbs on the Opal Mini's Other Two Colors",
+      "description": "The GE Profile Opal Mini comes in three colors at the same $299, and two of the three listings state 36 lbs a day in the headline before contradicting themselves with 34 lbs in the very next sentence. Which number to actually believe.",
+      "category": "Honest take",
+      "hero": "hero-ge-profile-opal-mini-color-variants-same-machine",
+      "minutes": 17,
+      "date": "2026-11-29",
+      "featured": true
     }
   ]
 }
