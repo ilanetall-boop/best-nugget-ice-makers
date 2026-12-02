@@ -560,6 +560,16 @@
       "minutes": 14,
       "date": "2026-12-01",
       "featured": true
+    },
+    {
+      "slug": "ge-profile-opal-side-tank-accessory-color-matching",
+      "title": "GE Sells the Opal Side Tank Accessory in Three Colors — But Not for the Same Machine",
+      "description": "The Opal 2.0 Ultra accessory comes in Black and Stone White at $70.00 each, while a separate Peony Pink version exists only for the smaller Opal MINI. Why matching the color is the easy part and matching the model number is the part that actually matters.",
+      "category": "Buying guide",
+      "hero": "hero-ge-profile-opal-side-tank-accessory-color-matching",
+      "minutes": 15,
+      "date": "2026-12-02",
+      "featured": true
     }
   ]
 }
