@@ -600,6 +600,16 @@
       "minutes": 14,
       "date": "2026-12-05",
       "featured": true
+    },
+    {
+      "slug": "silonns-36lb-tier-three-listings-three-prices",
+      "title": "Silonn's 36-Lb Tier Has Three Separate Listings at Three Different Prices",
+      "description": "A black 'Compact' Silonn 36-lb machine, a stainless twin and a second black listing sell at three different prices for what reads as the same specification sheet. What actually separates the three.",
+      "category": "Comparison",
+      "hero": "hero-silonns-36lb-tier-three-listings-three-prices",
+      "minutes": 14,
+      "date": "2026-12-06",
+      "featured": true
     }
   ]
 }
