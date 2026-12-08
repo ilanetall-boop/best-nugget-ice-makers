@@ -1,0 +1,571 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What UV-C Purification Actually Does on a 60-Lb Nugget Ice Maker</title>
+<meta name="description" content="One machine in the catalogue adds a UV-C step to its water path and says so right in the title. What that light is actually sanitizing, and why two established flagships skip it entirely.">
+<link rel="canonical" href="https://best-nugget-ice-makers.com/what-uv-c-purification-does-on-a-nugget-ice-maker">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Best Nugget Ice Makers">
+<meta property="og:title" content="What UV-C Purification Actually Does on a 60-Lb Nugget Ice Maker">
+<meta property="og:description" content="One machine in the catalogue adds a UV-C step to its water path and says so right in the title. What that light is actually sanitizing, and why two established flagships skip it entirely.">
+<meta property="og:image" content="https://best-nugget-ice-makers.com/images/hero-what-uv-c-purification-does-on-a-nugget-ice-maker.webp">
+<meta name="theme-color" content="#08191c">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+<link rel="alternate icon" href="/favicon.ico">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>
+  :root{
+    --ground:#f3f3f6; --surface:#ffffff; --surface-2:#e8ecf0;
+    --ink:#121d21; --ink-soft:#253942; --muted:#626e74; --line:#dbe1e5;
+    --ice:#287795; --ice-deep:#165367; --ice-tint:#e7f2f6;
+    --steel:#5a7389; --steel-lite:#829db3; --steel-tint:#e2e9ef;
+    --dark:#081719; --dark-2:#11292c; --on-dark:#e9eef2; --on-dark-mute:#9facb2;
+    --star:#1e5fbb;
+    --shadow:0 1px 2px rgba(35,16,22,.05),0 22px 48px -26px rgba(35,16,22,.32);
+    --shadow-sm:0 1px 2px rgba(35,16,22,.05),0 10px 24px -16px rgba(35,16,22,.26);
+    --radius:20px; --radius-sm:12px; --maxw:1120px;
+    --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Times New Roman",serif;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  }
+  @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+    --ground:#070f14; --surface:#0d1b1f; --surface-2:#132328;
+    --ink:#e9eef2; --ink-soft:#c7d3d8; --muted:#939ea3; --line:#1d3138;
+    --ice:#7ebce3; --ice-deep:#a6d4f0; --ice-tint:#11242a;
+    --steel:#84a2bf; --steel-lite:#9fb9d4; --steel-tint:#15191d;
+    --surface-2b:#132328;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 24px 52px -28px rgba(0,0,0,.7);
+    --shadow-sm:0 1px 2px rgba(0,0,0,.4),0 12px 26px -18px rgba(0,0,0,.6);
+  }}
+  :root[data-theme="dark"]{
+    --ground:#070f14; --surface:#0d1b1f; --surface-2:#132328;
+    --ink:#e9eef2; --ink-soft:#c7d3d8; --muted:#939ea3; --line:#1d3138;
+    --ice:#7ebce3; --ice-deep:#a6d4f0; --ice-tint:#11242a;
+    --steel:#84a2bf; --steel-lite:#9fb9d4; --steel-tint:#15191d;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 24px 52px -28px rgba(0,0,0,.7);
+    --shadow-sm:0 1px 2px rgba(0,0,0,.4),0 12px 26px -18px rgba(0,0,0,.6);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--ground);color:var(--ink);font-family:var(--sans);
+    font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 26px}
+  a{color:inherit}
+  h1,h2,h3{margin:0;line-height:1.08;letter-spacing:-.01em;text-wrap:balance}
+  .serif{font-family:var(--serif)}
+  p{margin:0 0 1rem}
+  .eyebrow{font-family:var(--sans);font-size:.72rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase}
+  .tnum{font-variant-numeric:tabular-nums}
+  .stars{color:var(--star);letter-spacing:2px}
+
+  /* ---------- header ---------- */
+  header.site{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--ground) 82%,transparent);
+    backdrop-filter:saturate(1.3) blur(12px);border-bottom:1px solid var(--line)}
+  .bar{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .brand{display:inline-flex;align-items:center;gap:11px;text-decoration:none;color:var(--ink);font-weight:700;letter-spacing:-.01em}
+  .brand .bn{font-family:var(--serif);font-size:1.16rem}
+  nav.site a{color:var(--muted);text-decoration:none;font-size:.86rem;font-weight:600;letter-spacing:.01em;margin-left:22px;transition:color .2s}
+  nav.site a:hover{color:var(--ink)}
+  @media (max-width:660px){nav.site{display:none}}
+
+  /* ---------- hero (immersive dark, cold light) ---------- */
+  .hero{position:relative;background:radial-gradient(120% 90% at 80% -10%,var(--dark-2),var(--dark) 60%);color:var(--on-dark);overflow:hidden;isolation:isolate}
+  .caustic{position:absolute;inset:-30%;z-index:0;opacity:.5;pointer-events:none;filter:blur(30px);
+    background:
+      radial-gradient(28% 40% at 22% 30%,rgba(232,121,143,.26),transparent 60%),
+      radial-gradient(24% 34% at 74% 24%,rgba(217,179,106,.22),transparent 60%),
+      radial-gradient(30% 42% at 60% 78%,rgba(155,34,71,.30),transparent 62%);
+    animation:drift 22s ease-in-out infinite alternate}
+  .caustic.b{opacity:.35;animation-duration:30s;animation-direction:alternate-reverse;
+    background:
+      radial-gradient(26% 36% at 40% 60%,rgba(243,163,179,.22),transparent 60%),
+      radial-gradient(22% 30% at 85% 70%,rgba(217,179,106,.20),transparent 60%)}
+  @keyframes drift{0%{transform:translate3d(-2%,-1%,0) scale(1)}50%{transform:translate3d(3%,2%,0) scale(1.08)}100%{transform:translate3d(-1%,3%,0) scale(1.04)}}
+  .hero .wrap{position:relative;z-index:1;padding:74px 26px 88px}
+  .hero .eyebrow{color:var(--steel-lite)}
+  .hero h1{font-family:var(--serif);font-weight:600;font-size:clamp(2.5rem,1.4rem+4.6vw,4.7rem);letter-spacing:-.02em;max-width:15ch;margin:.5rem 0 0}
+  .hero h1 em{font-style:italic;color:var(--steel-lite)}
+  .hero .lede{font-size:1.24rem;line-height:1.55;color:var(--on-dark-mute);max-width:52ch;margin-top:1.3rem}
+  .hero .meta{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:26px;font-size:.86rem;color:var(--on-dark-mute)}
+  .hero .meta b{color:var(--on-dark)}
+  .rule{height:1px;background:linear-gradient(90deg,var(--steel),transparent);border:0;margin:26px 0 0;max-width:220px}
+
+  /* ---------- #1 feature (the centerpiece) ---------- */
+  .feature{position:relative;z-index:2;margin:-56px 0 0}
+  .feature .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);
+    display:grid;grid-template-columns:1.1fr 1fr;overflow:hidden}
+  .feature .left{padding:38px}
+  .feature .kick{display:inline-flex;align-items:center;gap:9px;color:var(--steel-text);font-weight:700;font-size:.74rem;letter-spacing:.16em;text-transform:uppercase}
+  .feature .kick::before{content:"";width:26px;height:1px;background:var(--steel)}
+  .feature h2{font-family:var(--serif);font-weight:600;font-size:clamp(1.8rem,1.2rem+2vw,2.7rem);margin:.5rem 0 .2rem}
+  .feature .verdict{color:var(--ink-soft);font-size:1.06rem;margin:.4rem 0 1rem;max-width:44ch}
+  .feature .rl{display:flex;align-items:center;gap:10px;font-size:.92rem;color:var(--muted);margin-bottom:1.2rem;flex-wrap:wrap}
+  .feature .rl b{color:var(--ink)}
+  .btn{display:inline-flex;align-items:center;gap:9px;background:var(--ice);color:#fff;font-weight:700;
+    padding:14px 26px;border-radius:12px;text-decoration:none;box-shadow:var(--shadow-sm);transition:transform .15s,background .2s}
+  .btn:hover{background:var(--ice-deep);transform:translateY(-1px)}
+  .btn .arw{transition:transform .2s}.btn:hover .arw{transform:translateX(3px)}
+  .feature .right{background:linear-gradient(160deg,var(--dark-2),var(--dark));color:var(--on-dark);padding:38px;display:flex;flex-direction:column;justify-content:center;gap:6px;position:relative}
+  .feature .right .lab{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--on-dark-mute)}
+  .feature .bigprice{font-family:var(--serif);font-size:clamp(3rem,2rem+4vw,4.4rem);font-weight:600;line-height:1;color:var(--steel-lite)}
+  .feature .bigprice sup{font-size:.4em;top:-1.2em;color:var(--on-dark)}
+  .feature .right .note{color:var(--on-dark-mute);font-size:.92rem;margin-top:6px;max-width:30ch}
+  .feature .right .mono{margin-top:16px;font-family:var(--serif);font-size:1.05rem;color:var(--on-dark)}
+  @media (max-width:820px){.feature .card{grid-template-columns:1fr}.feature .right{order:-1}}
+
+  /* ---------- generic section ---------- */
+  section{padding:44px 0}
+  .kicker{display:flex;align-items:center;gap:14px;margin-bottom:6px}
+  .kicker .eyebrow{color:var(--ice-deep)}
+  .kicker::after{content:"";flex:1;height:1px;background:var(--line)}
+  .h2{font-family:var(--serif);font-weight:600;font-size:clamp(1.7rem,1.2rem+1.7vw,2.5rem);letter-spacing:-.01em}
+  .sub{color:var(--muted);max-width:62ch;margin:.6rem 0 0}
+
+  .notes{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;margin-top:24px}
+  .notes .n{background:var(--surface);padding:24px}
+  .notes .num{font-family:var(--serif);font-size:1.5rem;color:var(--steel-text);line-height:1}
+  .notes h3{font-size:1.02rem;font-weight:750;margin:.5rem 0 .35rem}
+  .notes p{font-size:.9rem;color:var(--muted);margin:0}
+  @media (max-width:820px){.notes{grid-template-columns:1fr 1fr}}
+  @media (max-width:520px){.notes{grid-template-columns:1fr}}
+
+  /* comparison */
+  .tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-sm);background:var(--surface);margin-top:22px}
+  table{border-collapse:collapse;width:100%;min-width:740px;font-size:.94rem}
+  thead th{background:var(--surface-2);text-align:left;padding:16px;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);border-bottom:1px solid var(--line)}
+  td{padding:15px 16px;border-bottom:1px solid var(--line);vertical-align:middle}
+  tbody tr:last-child td{border-bottom:0}
+  tbody tr:hover{background:var(--surface-2)}
+  td.name{font-family:var(--serif);font-weight:600;font-size:1.05rem}
+  .win td{background:var(--steel-tint)}
+  .win td.name{color:var(--steel-text)}
+  .win td:first-child{box-shadow:inset 3px 0 0 var(--steel)}
+  .price{font-weight:800;font-variant-numeric:tabular-nums}
+  .rev{color:var(--muted);font-size:.82rem}
+  .tget{display:inline-block;background:var(--ink);color:var(--surface);font-weight:700;font-size:.8rem;padding:8px 14px;border-radius:9px;text-decoration:none;white-space:nowrap;transition:background .2s}
+  .tget:hover{background:var(--ice-deep);color:#fff}
+
+  /* picks (editorial cards) */
+  .picks{display:flex;flex-direction:column;gap:26px;margin-top:26px}
+  .pick{display:grid;grid-template-columns:96px 1fr auto;gap:26px;align-items:start;
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-sm);padding:28px}
+  .pick .rank{font-family:var(--serif);font-size:2.6rem;color:var(--steel-text);line-height:.9;font-weight:600}
+  .pick .rank small{display:block;font-family:var(--sans);font-size:.6rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:700;margin-top:8px}
+  .pick h3{font-family:var(--serif);font-weight:600;font-size:1.44rem}
+  .pick .who{color:var(--ice-deep);font-weight:700;font-size:.9rem;margin:.25rem 0 .5rem}
+  .pick .rl2{display:flex;align-items:center;gap:8px;font-size:.86rem;color:var(--muted);margin-bottom:.7rem;flex-wrap:wrap}
+  .pick .rl2 b{color:var(--ink)}
+  .pick p.body{margin:.2rem 0 0;color:var(--ink-soft)}
+  .quote{border-left:2px solid var(--steel);padding-left:14px;margin:.9rem 0 0;font-family:var(--serif);font-style:italic;color:var(--ink);font-size:1.02rem}
+  .aside{display:flex;flex-direction:column;align-items:flex-end;gap:12px;text-align:right;min-width:150px}
+  .aside .pr{font-family:var(--serif);font-size:2rem;font-weight:600;font-variant-numeric:tabular-nums;line-height:1}
+  .aside .tag{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+  .buy{display:inline-flex;align-items:center;gap:8px;background:var(--ice);color:#fff;font-weight:700;padding:11px 20px;border-radius:10px;text-decoration:none;transition:background .2s,transform .15s;font-size:.92rem}
+  .buy:hover{background:var(--ice-deep);transform:translateY(-1px)}
+  @media (max-width:820px){.pick{grid-template-columns:64px 1fr}.aside{grid-column:1/-1;flex-direction:row;justify-content:space-between;align-items:center;text-align:left;border-top:1px solid var(--line);padding-top:16px}}
+
+  /* method / faq */
+  .cols{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:22px}
+  @media (max-width:760px){.cols{grid-template-columns:1fr}}
+  .panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:28px;box-shadow:var(--shadow-sm)}
+  .panel .eyebrow{color:var(--ice-deep)}
+  .panel h3{font-family:var(--serif);font-weight:600;font-size:1.3rem;margin:.5rem 0 .5rem}
+  .panel p{color:var(--muted);margin:0}
+  .faq details{border-top:1px solid var(--line);padding:16px 0}
+  .faq details:first-of-type{border-top:0}
+  .faq summary{cursor:pointer;font-family:var(--serif);font-size:1.12rem;list-style:none;display:flex;justify-content:space-between;gap:14px;color:var(--ink)}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";color:var(--steel-text);font-family:var(--sans);font-weight:700}
+  .faq details[open] summary::after{content:"–"}
+  .faq p{margin:.8rem 0 0;color:var(--muted)}
+
+  footer.site{margin-top:20px;background:var(--dark);color:var(--on-dark-mute)}
+  footer .wrap{padding:40px 26px}
+  footer .fbrand{font-family:var(--serif);color:var(--on-dark);font-size:1.2rem}
+  footer p{font-size:.84rem;margin:.6rem 0 0;max-width:80ch}
+  footer a{color:var(--steel-lite)}
+  /* imagery */
+  .hero .wrap{display:grid;grid-template-columns:1.12fr .88fr;gap:48px;align-items:center}
+  .hero .himg{border-radius:20px;border:1px solid rgba(207,166,102,.4);box-shadow:0 30px 60px -30px rgba(0,0,0,.55);width:100%;height:auto;display:block}
+  @media (max-width:860px){.hero .wrap{grid-template-columns:1fr;gap:30px}}
+  .fpimg{background:#fff;border-radius:14px;padding:14px;box-shadow:0 12px 28px -14px rgba(0,0,0,.5);width:min(230px,70%);margin-bottom:16px}
+  .fpimg img{width:100%;height:auto;display:block}
+  .aside .pimg{width:150px;height:150px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px;display:flex;align-items:center;justify-content:center}
+  .aside .pimg img{max-width:100%;max-height:100%;display:block}
+  @media (max-width:820px){.aside .pimg{width:96px;height:96px;padding:6px}}
+  td.name{display:flex;align-items:center;gap:12px}
+  .thumb{width:46px;height:46px;flex:0 0 auto;background:#fff;border:1px solid var(--line);border-radius:9px;padding:4px}
+  .thumb img{width:100%;height:100%;object-fit:contain;display:block}
+  :focus-visible{outline:2px solid var(--ice);outline-offset:3px;border-radius:5px}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}.btn:hover,.buy:hover{transform:none}}
+</style>
+<style>
+  .prose{max-width:68ch}
+  .prose p{margin:0 0 1.1rem;color:var(--ink-soft)}
+  .disclosure{font-size:.86rem;color:var(--muted);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:28px 0 0;max-width:68ch}
+</style>
+<style id="a11y">:root{--steel-text:#3f5163;--star:#195297}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--steel-text:#9fb9d4;--star:#6797cc}}:root[data-theme="dark"]{--steel-text:#9fb9d4;--star:#6797cc}nav.site a{color:var(--ink-soft)}.stars{color:var(--star)}thead th{color:var(--ink-soft)}.rev{color:var(--ink-soft)}.kick{color:var(--steel-text)}.win td.name{color:var(--steel-text)}a.btn,a.buy,.btn,.buy{background:#246c89 !important;color:#fff !important;text-decoration:none !important}a.btn:hover,a.buy:hover,.btn:hover,.buy:hover{background:#165367 !important}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) a.btn,:root:not([data-theme="light"]) a.buy,:root:not([data-theme="light"]) .btn,:root:not([data-theme="light"]) .buy{background:#a6d2ed !important;color:#0c1f29 !important}:root:not([data-theme="light"]) .btn:hover,:root:not([data-theme="light"]) .buy:hover{background:#c2e1f5}}:root[data-theme="dark"] a.btn,:root[data-theme="dark"] a.buy,:root[data-theme="dark"] .btn,:root[data-theme="dark"] .buy{background:#a6d2ed !important;color:#0c1f29 !important}</style>
+<script type="text/javascript">
+(function(c,l,a,r,i,t,y){
+    c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+    t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+    y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+})(window, document, "clarity", "script", "yw2xrr7wif");
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2R5GXMZLPF"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());gtag('config', 'G-2R5GXMZLPF');</script>
+</head>
+<body>
+<header class="site"><div class="wrap bar">
+  <a class="brand" href="/" aria-label="Best Nugget Ice Makers">
+    <svg class="logomark" width="36" height="36" viewBox="0 0 40 40" aria-hidden="true">
+      <defs><radialGradient id="lm" cx="34%" cy="26%" r="86%"><stop offset="0" stop-color="#2a7b9d"/><stop offset=".7" stop-color="#165367"/><stop offset="1" stop-color="#0f2529"/></radialGradient></defs>
+      <circle cx="20" cy="20" r="19" fill="url(#lm)"/>
+      <circle cx="20" cy="20" r="18.4" fill="none" stroke="#829db3" stroke-width="1.1" stroke-opacity=".92"/>
+      <circle cx="20" cy="20" r="15.3" fill="none" stroke="#e9eef2" stroke-width=".6" stroke-opacity=".22"/>
+      <path d="M20 11.6 26.4 15.4v7.6L20 26.8 13.6 23V15.4Z" fill="none" stroke="#f1f6f8" stroke-width="1.9" stroke-linejoin="round"/>
+      <path d="M13.6 15.4 20 19.2l6.4-3.8" fill="none" stroke="#f1f6f8" stroke-width="1.5" stroke-linejoin="round"/>
+      <path d="M20 19.2v7.6" fill="none" stroke="#f1f6f8" stroke-width="1.5"/>
+      <path d="M12.6 29.8h14.8" fill="none" stroke="#9fb9d4" stroke-width="1.7" stroke-linecap="round"/>
+    </svg>
+    <span class="bn">Best&thinsp;Nugget&thinsp;Ice&thinsp;Makers</span>
+  </a>
+  <nav class="site" aria-label="Primary">
+    <a href="/#feature">Top pick</a><a href="/#compare">Compare</a><a href="/#picks">The six</a><a href="/#how">Method</a><a href="/#faq">FAQ</a>
+  <a href="/guides">All guides</a></nav>
+</div></header>
+
+<div class="hero">
+  <div class="caustic" aria-hidden="true"></div><div class="caustic b" aria-hidden="true"></div>
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Honest Take &middot; Water Treatment on Countertop Nugget Ice Makers</span>
+      <h1 class="serif">A light bulb in the water tank. What is it actually for?</h1>
+      <p class="lede">One machine in this catalogue adds a UV-C step to its water path and puts it right in the listing title. Two of the best-known flagships in the category &mdash; a Silonn and the GE Profile Opal Ultra &mdash; skip it completely and lean on a self-clean cycle instead. Both approaches ship from reputable brands, which means the gap isn't a safety problem to panic over. It's a design choice worth actually understanding before you decide it matters to you.</p>
+      <div class="meta"><span>By <b>Ilane Tall</b></span><span>Updated <b>December 8, 2026</b></span><span>Research-based &mdash; <b>no testing lab, no invented scores</b></span></div>
+      <hr class="rule">
+    </div>
+    <img class="himg" src="/images/hero-what-uv-c-purification-does-on-a-nugget-ice-maker.webp" width="1600" height="900" loading="eager" fetchpriority="high" decoding="async" alt="Close-up of a UV-C sanitizing light inside a nugget ice maker's internal water tank, beside a glass of soft chewable ice pellets">
+  </div>
+</div>
+
+<div class="wrap">
+
+  <div class="disclosure">Affiliate disclosure: we may earn a commission if you buy through the Amazon links on this page, at no extra cost to you. See <a href="#how">how we picked</a> below.</div>
+
+  <section id="intro">
+    <div class="prose" style="margin-top:28px">
+      <p>Scroll through enough nugget ice maker listings and most of the vocabulary repeats: removable tank, self-cleaning, 24-hour daily output, low noise. Then one listing breaks the pattern. The 60-lb countertop model we're looking at here &mdash; 60lbs/24H output, a 5-minute first batch, a dual water tank, a pre-filter, and the phrase <b>UV-C Purify</b> printed right in its own title &mdash; adds a step the rest of the category treats as optional. Meanwhile two of the most established names in nugget ice, the <a href="/silonns-36lb-tier-three-listings-three-prices">Silonn</a> 44-lb flagship with its 3-litre removable tank and the <a href="/ge-profile-opal-ultra-three-identical-stainless-listings">GE Profile Opal Ultra</a> with its 1-gallon XL side tank, don't mention UV-C anywhere in their specifications at all. They rely on a self-clean cycle instead.</p>
+      <p>That split is the honest story this guide is built around. It isn't that one of these three machines is unsafe and the other two cut a corner &mdash; GE and Silonn are both large, established appliance brands that would not ship a genuinely unsanitary design into a kitchen appliance category. It's that two different, defensible engineering philosophies exist side by side in the same product class, and the marketing copy on the UV-C model doesn't explain what the light is actually doing, what it isn't doing, or why the other two machines don't bother. We compared what each listing states about its water path, the pre-filter stage, the tank layout, and the self-clean cycle each design leans on, so you can tell the difference between a feature that solves a real problem and one that's mostly there to be a bullet point.</p>
+    </div>
+  </section>
+
+  <!-- WHAT'S LEFT TO KILL -->
+  <section id="kill">
+    <div class="kicker"><span class="eyebrow">First question</span></div>
+    <h2 class="h2">A compressor already freezes the water solid. What is UV-C there to kill?</h2>
+    <div class="prose" style="margin-top:18px">
+      <p>It's a fair question, and it's the one the marketing copy never actually answers. Every machine in this category, UV-C or not, uses a compressor to chill a metal surface below freezing and scrape off the ice that forms, compacting it into the soft, chewable nugget shape the whole category is named for. Freezing itself does slow microbial activity &mdash; cold water supports far less biological growth than warm water &mdash; but freezing is not sterilization. Many microorganisms survive being frozen and simply resume activity once the water or ice thaws; a nugget ice maker's bin sits at a few degrees below freezing, not at the temperatures used in food sterilization, and the ice itself is constantly melting back into the reservoir and being remade, which means the same water recirculates through the system over and over rather than passing through once and leaving.</p>
+      <p>That recirculation is the actual target. UV-C light at the right wavelength and exposure time damages the DNA of bacteria, mold spores and other microorganisms enough to stop them reproducing, which is a different job than freezing does. The machine isn't using UV-C to make the ice itself more frozen or more solid &mdash; it's treating the water before it becomes ice, at a stage in the path where that water is going to sit, recirculate and get reused rather than pass through once. Put plainly: freezing the water solid and purifying the water are two separate problems, and a compressor only solves the first one.</p>
+      <p>This is also why the feature shows up on a machine that's explicit about its water tank layout and not on every machine in the category. UV-C only does useful work if the water actually passes the light at some point in its path with enough exposure to matter. A design has to be built around that step on purpose; it isn't something you can bolt onto any tank as an afterthought.</p>
+    </div>
+  </section>
+
+  <!-- DUAL TANK -->
+  <section id="dualtank">
+    <div class="kicker"><span class="eyebrow">Second question</span></div>
+    <h2 class="h2">Where the step actually sits: a dual-tank water path</h2>
+    <div class="prose" style="margin-top:18px">
+      <p>The 60-lb UV-C model's listing describes a <b>Dual Water Tank</b> arrangement: a 3-litre tank inside the machine and a separate 3.8-litre tank outside it. That two-tank layout is the physical context the UV-C step lives inside, and it's worth understanding on its own terms before asking whether the light matters. An external tank you fill and top up, feeding an internal tank that actually supplies the ice-making mechanism, is a different plumbing arrangement than the single internal reservoir most nugget ice makers use &mdash; the kind of side-tank design GE also uses on its larger Opal machines, where a detachable external tank feeds the unit so you refill less often without opening the main cabinet. Our guide to <a href="/ge-profile-opal-mini-side-tank-accessory-vs-mini-pro">GE's side-tank accessory versus buying it built in</a> covers that same two-tank idea from the other direction, for anyone deciding whether a split reservoir is worth paying for on a different machine entirely.</p>
+      <p>On the UV-C model, the combined 6.8 litres across both tanks is itself a meaningfully larger total reservoir than the 3-litre tank on the Silonn flagship, which matters for how long the machine runs unattended independent of anything to do with purification. But the detail that's actually relevant to this guide is where in that two-tank path the UV-C stage sits: inside the internal tank, treating the water that's about to be drawn into the ice-making cycle, rather than the moment water first enters the external tank from your tap or pitcher. That placement makes sense given the goal. Tap water passing through a pre-filter on its way into the external tank is already reasonably clean; the water that benefits most from a sanitizing step is the water that's already inside the system, sitting and recirculating between ice-making cycles.</p>
+      <p>None of this tells us the UV-C stage's exposure time, wavelength, or how it's validated against a specific reduction standard &mdash; the listing doesn't publish those figures, and we're not going to invent them. What the listing does commit to is the dual-tank structure and the fact that the light sits inside it, which is enough to understand what the feature is doing without pretending to know more than the spec sheet states.</p>
+    </div>
+  </section>
+
+  <!-- WHY THE OTHERS SKIP IT -->
+  <section id="skip">
+    <div class="kicker"><span class="eyebrow">Third question</span></div>
+    <h2 class="h2">Why the Silonn flagship and the GE Opal Ultra skip the step entirely</h2>
+    <div class="prose" style="margin-top:18px">
+      <p>If UV-C treats recirculating water, and every nugget ice maker recirculates water, the obvious follow-up is why the category's two most recognizable flagships don't include it. The <a href="/silonns-36lb-tier-three-listings-three-prices">Silonn</a> 44-lb machine with its 3-litre removable tank and 12-hour timer states a self-clean cycle as its answer to water hygiene, not a continuous sanitizing step. The <a href="/ge-profile-opal-ultra-three-identical-stainless-listings">GE Profile Opal Ultra</a>, with its 1-gallon XL side tank and 38 lbs/day output, takes the same position: no UV-C in its specifications, a self-clean cycle instead, and GE's own long track record of building the Opal line around that approach across multiple models.</p>
+      <p>The underlying logic is different, not necessarily worse. UV-C is a continuous, passive treatment: a light runs while the machine operates, constantly reducing microbial load in the water as it passes, with no action required from the owner between cleanings. A self-clean cycle is a periodic, active treatment: on a schedule you control, usually with a descaling solution or citric acid running through the system, you flush and sanitize the whole path in one deliberate pass, then resume normal operation. One approach treats the problem continuously at a low level; the other treats it thoroughly but only when you run it. Neither is a workaround for skipping the other &mdash; a self-clean cycle on a schedule you actually keep is a real sanitizing step, just one that depends on you running it, where UV-C's advantage is that it doesn't.</p>
+      <p>Why would two flagship-tier machines choose the maintenance-dependent approach when a passive one exists? Cost and complexity are the plainest answers: a UV-C emitter and the circuit board to drive it, housed safely inside a sealed water tank, is a part that can fail, a part that adds to the unit's price, and a part that has to be engineered around rather than simply bolted inside water-handling plumbing. A self-clean cycle, by contrast, reuses the machine's existing pump and tubing to run a cleaning solution through, which means no new hardware at all &mdash; it's a feature built almost entirely in firmware. For a flagship model competing on daily output, tank size and brand reputation rather than on novel hardware, leaving UV-C out and asking the owner to run the self-clean cycle on schedule is a reasonable trade that two different established brands independently made the same way.</p>
+    </div>
+  </section>
+
+  <!-- PRE-FILTER -->
+  <section id="prefilter">
+    <div class="kicker"><span class="eyebrow">Fourth question</span></div>
+    <h2 class="h2">What the pre-filter already removes before water reaches the UV stage</h2>
+    <div class="prose" style="margin-top:18px">
+      <p>The UV-C model's listing states a <b>Pre-filter</b> as a separate line item from UV-C purification, and that separation matters: the two stages do different jobs, and understanding the difference is the key to knowing whether UV-C is doing meaningful extra work or treating water that's already clean. A pre-filter is a physical and chemical screening stage, typically built to catch sediment, loose particulate and, depending on the media used, reduce chlorine taste and odor before water ever reaches the tank that feeds the ice-making mechanism. That's filtration in the conventional sense: it removes things that are already in the water by trapping or adsorbing them.</p>
+      <p>UV-C purification doesn't remove anything from the water at all. It doesn't filter out sediment, it doesn't reduce chlorine, and it doesn't change the water's taste or clarity. What it does is damage the genetic material of microorganisms already present in the water so they can't reproduce &mdash; a biological control, not a mechanical or chemical one. A pre-filter stage and a UV-C stage are solving entirely different categories of problem, which is exactly why a listing would mention both as separate features rather than treating one as making the other redundant. Clean-looking, sediment-free water that passes a pre-filter can still carry bacteria a filter's pore size was never designed to catch; that's the gap UV-C is built to close.</p>
+      <p>Put the two stages in the order they actually run: water enters, the pre-filter strips out particulate and some chemical taste, and only afterward does the water reach the UV-C stage inside the internal tank, where biological load gets reduced on water that's already been mechanically cleaned. Skipping either step would leave a different problem unsolved &mdash; a pre-filter without UV-C still has whatever microorganisms the tap water or the air carried in; UV-C without a pre-filter is shining a sanitizing light through water still carrying visible sediment, which is far less effective since particulate can shield organisms from direct exposure to the light.</p>
+    </div>
+  </section>
+
+  <!-- SEALED LOOP -->
+  <section id="sealed">
+    <div class="kicker"><span class="eyebrow">Fifth question</span></div>
+    <h2 class="h2">Does a sealed recirculating loop need UV-C at all, or just a shorter cleaning interval?</h2>
+    <div class="prose" style="margin-top:18px">
+      <p>This is the question that actually decides which side of this split makes sense for a given kitchen, and it's also the one neither listing is positioned to answer honestly, because both are selling a design, not debating one. A sealed recirculating loop &mdash; the kind every countertop nugget ice maker uses, UV-C or not &mdash; has a real advantage over an open system: it isn't exposed to open air, dust or hands between cycles, which limits how much new contamination gets introduced after the initial fill. That's a meaningfully different situation from, say, a kitchen sponge or an open pitcher sitting out, and it's part of why nugget ice makers generally aren't considered a high-risk appliance category in the first place.</p>
+      <p>But sealed isn't the same as sterile, and a closed loop has its own failure mode: standing water that recirculates for hours or days without fresh exposure to outside air is exactly the condition where biofilm &mdash; a thin layer of microbial growth that adheres to tubing and tank walls &mdash; can build up over time if the system is never flushed. That's a slower, cumulative process rather than something that happens overnight, and it's the specific thing a self-clean cycle run on schedule interrupts: flushing the loop with a cleaning solution before biofilm has time to establish itself. Our guide to <a href="/nugget-ice-maker-clearance-and-ventilation-requirements">how much clearance a nugget ice maker actually needs</a> covers the airflow side of keeping a sealed compressor appliance running properly; the water side follows the same principle &mdash; a sealed system still needs scheduled attention, just less of it than an open one.</p>
+      <p>So does a sealed loop need UV-C, or just a shorter cleaning interval? Both answers are defensible, and that's the honest conclusion rather than a dodge: UV-C is one more sealed part that does the biofilm-prevention job continuously and without depending on the owner's memory, while a disciplined cleaning schedule does the same job periodically and depends entirely on actually running it. Larger, more complex machines in this category make the same trade in the other direction too &mdash; our look at the <a href="/biggest-nugget-ice-maker-130-lbs-a-day-worth-it">biggest built-in nugget ice maker and whether its added complexity is worth it</a> covers a different axis of that same one-more-part-versus-one-less-part decision at a much larger scale. For a kitchen in a region with hard or variable water quality, or for anyone who knows a self-clean cycle will get skipped more often than run, a passive continuous step has real appeal. For anyone who already treats descaling as a non-negotiable monthly habit, a self-clean cycle on a machine without UV-C does the same underlying job without adding a part that can eventually fail.</p>
+    </div>
+  </section>
+
+  <!-- COMPARE -->
+  <section id="compare">
+    <div class="kicker"><span class="eyebrow">Side by side</span></div>
+    <h2 class="h2">The three, compared</h2>
+    <div class="tablewrap"><table>
+      <thead>
+        <tr><th>Model</th><th>Best for</th><th>Daily output</th><th>Water sanitizing approach</th><th>Get it</th></tr>
+      </thead>
+      <tbody>
+        <tr class="win">
+          <td class="name"><span class="thumb"><img src="/images/amazon-B0H5C5PM8B.webp" alt="" width="800" height="800" loading="lazy" decoding="async"></span>60-Lb Dual-Tank UV-C Model</td>
+          <td>One continuous sanitizing step</td>
+          <td>60 lbs/24h</td>
+          <td>Pre-filter + UV-C purify, dual tank (3L internal + 3.8L external)</td>
+          <td><a class="tget" href="https://www.amazon.com/dp/B0H5C5PM8B?tag=bestnuggetice-20" rel="nofollow sponsored noopener" target="_blank">Get it</a></td>
+        </tr>
+        <tr>
+          <td class="name"><span class="thumb"><img src="/images/amazon-B0H3KR9255.webp" alt="" width="800" height="800" loading="lazy" decoding="async"></span>Silonn 44 lbs</td>
+          <td>Fewest sealed parts</td>
+          <td>44 lbs/24h</td>
+          <td>Self-clean cycle, 3L removable tank, 12H timer</td>
+          <td><a class="tget" href="https://www.amazon.com/dp/B0H3KR9255?tag=bestnuggetice-20" rel="nofollow sponsored noopener" target="_blank">Get it</a></td>
+        </tr>
+        <tr>
+          <td class="name"><span class="thumb"><img src="/images/amazon-B0GSB7YQRC.webp" alt="" width="800" height="800" loading="lazy" decoding="async"></span>GE Profile Opal Ultra</td>
+          <td>Fewest refills, name-brand track record</td>
+          <td>38 lbs/day</td>
+          <td>Self-clean cycle, 1-gallon XL side tank</td>
+          <td><a class="tget" href="https://www.amazon.com/dp/B0GSB7YQRC?tag=bestnuggetice-20" rel="nofollow sponsored noopener" target="_blank">Get it</a></td>
+        </tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <!-- PICKS -->
+  <section id="picks">
+    <div class="kicker"><span class="eyebrow">The picks</span></div>
+    <h2 class="h2">The picks, by whether you want one more sealed part or one less</h2>
+    <div class="picks">
+      <article class="pick">
+        <div class="rank">01<small>One more sealed part</small></div>
+        <div>
+          <h3 class="serif">60-Lb Dual-Tank UV-C Model</h3>
+          <p class="who">Best if you want continuous treatment and don't want to rely on remembering a clean cycle</p>
+          <div class="rl2"><b>60 lbs/24h</b><span>&middot;</span><b>5-min first ice</b><span>&middot;</span><b>UV-C purify</b><span>&middot;</span><span>Dual tank, pre-filter, 4.84-lb basket, self-cleaning, 40dB</span></div>
+          <p class="body">This is the middle price of the three and the only one that treats water continuously rather than periodically. Its dual-tank layout &mdash; a 3-litre internal tank fed by a 3.8-litre external one &mdash; gives it more total reservoir than the Silonn, and the pre-filter and UV-C stages run in sequence on water headed into that internal tank: particulate and chlorine taste out first, microbial load reduced second. It also lists a self-cleaning function of its own, so the UV-C step is additive to a clean cycle, not a replacement for one. The trade is one more part living inside a sealed water tank that, in principle, can eventually fail, in exchange for not depending on anyone's memory to run a clean cycle on schedule.</p>
+          <p class="quote">The right pick if continuous treatment matters more to you than minimizing the number of parts that could someday need replacing.</p>
+        </div>
+        <div class="aside">
+          <span class="pimg"><img src="/images/amazon-B0H5C5PM8B.webp" alt="60-lb countertop nugget ice maker with UV-C purification and dual water tank" width="800" height="800" loading="lazy" decoding="async"></span>
+                    <a class="buy" href="https://www.amazon.com/dp/B0H5C5PM8B?tag=bestnuggetice-20" rel="nofollow sponsored noopener" target="_blank">Check price &rarr;</a>
+        </div>
+      </article>
+      <article class="pick">
+        <div class="rank">02<small>One less sealed part</small></div>
+        <div>
+          <h3 class="serif">Silonn Nugget Ice Maker 44 lbs</h3>
+          <p class="who">Best for long unattended runs without an extra hardware stage in the water path</p>
+          <div class="rl2"><b>44 lbs/24h</b><span>&middot;</span><b>3L removable tank</b><span>&middot;</span><b>12-hour timer</b><span>&middot;</span><span>Self-clean cycle</span></div>
+          <p class="body">This is the least expensive of the three, and it's built around the other half of this guide's trade-off: no UV-C hardware living inside the tank, just a removable 3-litre reservoir and a self-clean cycle you run on your own schedule. For anyone who already treats descaling as routine maintenance, that's not a missing feature &mdash; it's one fewer sealed electronic part sitting in contact with water for years, which is itself a reasonable thing to prefer. The 12-hour timer and fully removable tank make the cleaning routine straightforward to actually keep up with, which is the condition under which skipping UV-C costs you nothing.</p>
+          <p class="quote">Skipping UV-C only costs you something if you're also going to skip the self-clean cycle. Don't do that, and this is the simpler machine for the same job.</p>
+        </div>
+        <div class="aside">
+          <span class="pimg"><img src="/images/amazon-B0H3KR9255.webp" alt="Silonn 44-lb nugget ice maker with removable 3-litre tank" width="800" height="800" loading="lazy" decoding="async"></span>
+                    <a class="buy" href="https://www.amazon.com/dp/B0H3KR9255?tag=bestnuggetice-20" rel="nofollow sponsored noopener" target="_blank">Check price &rarr;</a>
+        </div>
+      </article>
+      <article class="pick">
+        <div class="rank">03<small>Established brand, same approach</small></div>
+        <div>
+          <h3 class="serif">GE Profile Opal Ultra</h3>
+          <p class="who">Best if you want the fewest refills and a long-standing self-clean design from a name you know</p>
+          <div class="rl2"><b>38 lbs/day</b><span>&middot;</span><b>1-gallon XL side tank</b><span>&middot;</span><b>WiFi, stainless steel</b><span>&middot;</span><span>Self-clean cycle, Amazon Exclusive</span></div>
+          <p class="body">The priciest of the three, and the clearest sign that skipping UV-C isn't a budget shortcut: GE's Opal line has built its reputation on the self-clean cycle approach across multiple models, including this flagship with its 1-gallon XL side tank. That tank buys fewer refills, independent of anything to do with water treatment, and the self-clean cycle handles sanitizing the same way the Silonn does &mdash; on a schedule, thoroughly, rather than continuously and passively. If brand track record and refill interval are what you're optimizing for, the UV-C question becomes secondary to those two factors.</p>
+          <p class="quote">An established brand choosing the same self-clean approach as the Silonn is a reasonable signal that it isn't a corner being cut.</p>
+        </div>
+        <div class="aside">
+          <span class="pimg"><img src="/images/amazon-B0GSB7YQRC.webp" alt="GE Profile Opal Ultra nugget ice maker with 1-gallon side tank" width="800" height="800" loading="lazy" decoding="async"></span>
+                    <a class="buy" href="https://www.amazon.com/dp/B0GSB7YQRC?tag=bestnuggetice-20" rel="nofollow sponsored noopener" target="_blank">Check price &rarr;</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- METHOD -->
+  <section id="how">
+    <div class="kicker"><span class="eyebrow">Our method</span></div>
+    <h2 class="h2">How we picked &mdash; and what we can&rsquo;t tell you</h2>
+    <div class="cols">
+      <div class="panel">
+        <span class="eyebrow">What we did</span>
+        <h3>Listing specifications, compared directly</h3>
+        <p>We compared what each manufacturer states about its water path: tank layout and volume, pre-filter and UV-C claims where present, and the self-clean cycle each design relies on, for three countertop nugget ice makers from the same general output class. Where a listing states a figure directly &mdash; the UV-C model's dual-tank volumes, the Silonn's 12-hour timer, GE's 1-gallon XL side tank &mdash; we report it. Where a listing doesn't publish a UV-C wavelength, exposure time or validated reduction standard, we say so rather than fill the gap with a plausible-sounding number.</p>
+      </div>
+      <div class="panel">
+        <span class="eyebrow">What we didn&rsquo;t</span>
+        <h3>We don&rsquo;t run a testing lab</h3>
+        <p>We do not physically test these machines, we do not own them, we do not swab their water tanks, and we do not publish invented scores or ratings. Nobody credibly runs a microbiology lab on three countertop appliances to settle a comparison article. What we can do honestly is explain what UV-C and self-clean cycles each actually do as water-treatment methods, in general, and set each listing's own stated features against that explanation plainly.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="kicker"><span class="eyebrow">FAQ</span></div>
+    <h2 class="h2">Common questions</h2>
+    <div class="panel faq" style="margin-top:22px">
+      <details open><summary>Does UV-C sanitize the ice, or the water?</summary><p>The water, before it's frozen. UV-C light damages the genetic material of microorganisms in the water it passes through; it has no mechanism for reaching organisms once they're already locked inside solid ice. On this machine, the light sits inside the internal tank, treating water on its way into the ice-making cycle, not treating the finished nugget ice sitting in the bin.</p></details>
+      <details><summary>If the loop is sealed, why would it need UV-C at all?</summary><p>A sealed loop limits new contamination getting in from open air or handling, but it doesn't prevent biofilm &mdash; a thin layer of microbial growth on tubing and tank walls &mdash; from slowly building up in water that recirculates for long stretches without being flushed. UV-C addresses that continuously; a self-clean cycle run on schedule addresses the same risk periodically. Both are legitimate answers to the same question.</p></details>
+      <details><summary>Why don't the Silonn and GE Opal Ultra include a UV-C step?</summary><p>Both rely on a self-clean cycle instead: a periodic flush with a cleaning solution that sanitizes the whole water path in one deliberate pass, rather than a passive light that runs continuously. It reuses hardware the machine already has, rather than adding a new sealed component inside the tank, which keeps the design simpler at the cost of depending on the owner to actually run the cycle.</p></details>
+      <details><summary>Does the pre-filter make UV-C unnecessary, or the other way around?</summary><p>Neither replaces the other, because they remove different things. A pre-filter is mechanical and chemical: it traps sediment and can reduce chlorine taste before water reaches the tank. UV-C is biological: it disables microorganisms already in the water without removing anything physically. The 60-lb UV-C model runs both in sequence &mdash; filtration first, then the sanitizing light &mdash; because each stage solves a problem the other one doesn't touch.</p></details>
+    </div>
+  </section>
+
+  <!-- KEEP READING -->
+  <section id="related">
+    <div class="kicker"><span class="eyebrow">Keep reading</span></div>
+    <h2 class="h2">More from Best Nugget Ice Makers</h2>
+    <div class="cols" style="margin-top:22px">
+      <div class="panel">
+        <span class="eyebrow">The full comparison</span>
+        <h3><a href="/">All six nugget ice makers, compared</a></h3>
+        <p>Our main buying guide covers the full range, including both the self-clean flagships named in this guide.</p>
+      </div>
+      <div class="panel">
+        <span class="eyebrow">Related reading</span>
+        <h3><a href="/cotlin-2-in-1-nugget-ice-maker-and-beverage-fridge">What combining two appliances actually costs</a></h3>
+        <p>A different kind of added-part trade-off: bolting a beverage fridge onto a nugget ice maker and selling both for one price.</p>
+      </div>
+      <div class="panel">
+        <span class="eyebrow">Related reading</span>
+        <h3><a href="/euhomy-alexa-nugget-ice-maker-vs-plain-35lb-listings">What a smart-home feature actually adds</a></h3>
+        <p>Another added-feature question: whether EUHOMY's Alexa-enabled model earns its place over the brand's plain listings.</p>
+      </div>
+      <div class="panel">
+        <span class="eyebrow">Browse</span>
+        <h3><a href="/guides">All guides</a></h3>
+        <p>Every comparison and how-to we've published on countertop nugget ice makers.</p>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<footer class="site"><div class="wrap">
+  <div class="fbrand">Best Nugget Ice Makers</div>
+  <p>Independent, research-based comparisons of countertop nugget ice makers.</p>
+  <p style="margin:.5rem 0 0"><a href="/about">About</a> · <a href="/guides">All guides</a> · <a href="/contact">Contact</a> · <a href="/privacy">Privacy</a></p>
+  <p>Reader-supported: we may earn a commission when you buy through our links, at no additional cost to you. Comparisons are based on published specs; we do not physically test products. As an Amazon Associate, we earn from qualifying purchases. © 2026 Best Nugget Ice Makers.</p>
+</div></footer>
+
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "What UV-C Purification Actually Does on a 60-Lb Nugget Ice Maker",
+ "description": "One machine in the catalogue adds a UV-C step to its water path and says so right in the title. What that light is actually sanitizing, and why two established flagships skip it entirely.",
+ "image": "https://best-nugget-ice-makers.com/images/hero-what-uv-c-purification-does-on-a-nugget-ice-maker.webp",
+ "author": { "@type": "Person", "name": "Ilane Tall" },
+ "publisher": { "@type": "Organization", "name": "Best Nugget Ice Makers" },
+ "datePublished": "2026-12-08",
+ "dateModified": "2026-12-08",
+ "mainEntityOfPage": "https://best-nugget-ice-makers.com/what-uv-c-purification-does-on-a-nugget-ice-maker"
+}
+</script>
+
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "Does UV-C sanitize the ice, or the water?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "The water, before it's frozen. UV-C light damages the genetic material of microorganisms in the water it passes through; it cannot reach organisms once they're already locked inside solid ice. On this machine the light sits inside the internal tank, treating water on its way into the ice-making cycle, not the finished nugget ice sitting in the bin."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "If the loop is sealed, why would it need UV-C at all?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "A sealed loop limits new contamination from open air or handling, but doesn't prevent biofilm from slowly building up in water that recirculates for long stretches without being flushed. UV-C addresses that continuously; a self-clean cycle run on schedule addresses the same risk periodically. Both are legitimate answers to the same question."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Why don't the Silonn and GE Opal Ultra include a UV-C step?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Both rely on a self-clean cycle instead: a periodic flush with a cleaning solution that sanitizes the whole water path in one pass, rather than a passive light running continuously. It reuses hardware the machine already has rather than adding a new sealed component inside the tank, keeping the design simpler at the cost of depending on the owner to run the cycle."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Does the pre-filter make UV-C unnecessary, or the other way around?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Neither replaces the other, because they remove different things. A pre-filter is mechanical and chemical, trapping sediment and reducing chlorine taste before water reaches the tank. UV-C is biological, disabling microorganisms already in the water without removing anything physically. The 60-lb UV-C model runs both in sequence because each stage solves a problem the other doesn't touch."
+   }
+  }
+ ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "UV-C Purification on Nugget Ice Makers: Three Compared",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "item": {
+        "@type": "Product",
+        "name": "60-Lb Countertop Nugget Ice Maker with UV-C Purify and Dual Water Tank",
+        "brand": { "@type": "Brand", "name": "SenCre" },
+        "image": "https://best-nugget-ice-makers.com/images/amazon-B0H5C5PM8B.webp"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "item": {
+        "@type": "Product",
+        "name": "Silonn Nugget Ice Maker 44 lbs/24H with 3L Removable Tank and 12H Timer",
+        "brand": { "@type": "Brand", "name": "Silonn" },
+        "image": "https://best-nugget-ice-makers.com/images/amazon-B0H3KR9255.webp"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "item": {
+        "@type": "Product",
+        "name": "GE Profile Opal Ultra Countertop Nugget Ice Maker",
+        "brand": { "@type": "Brand", "name": "GE Profile" },
+        "image": "https://best-nugget-ice-makers.com/images/amazon-B0GSB7YQRC.webp"
+      }
+    }
+  ]
+}
+</script>
+
+<script src="/site.js" defer></script>
+</body>
+</html>

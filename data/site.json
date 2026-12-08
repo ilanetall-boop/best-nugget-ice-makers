@@ -620,6 +620,16 @@
       "minutes": 16,
       "date": "2026-12-07",
       "featured": true
+    },
+    {
+      "slug": "what-uv-c-purification-does-on-a-nugget-ice-maker",
+      "title": "What UV-C Purification Actually Does on a 60-Lb Nugget Ice Maker",
+      "description": "One machine in the catalogue adds a UV-C step to its water path and says so right in the title. What that light is actually sanitizing, and why two established flagships skip it entirely.",
+      "category": "Honest take",
+      "hero": "hero-what-uv-c-purification-does-on-a-nugget-ice-maker",
+      "minutes": 17,
+      "date": "2026-12-08",
+      "featured": true
     }
   ]
 }
