@@ -650,6 +650,16 @@
       "minutes": 15,
       "date": "2026-12-13",
       "featured": true
+    },
+    {
+      "slug": "double-basket-built-in-nugget-ice-makers",
+      "title": "Double-Basket Built-In Nugget Ice Makers: Does Rotating Two Bins Beat One Big One",
+      "description": "Two 100-lb undercounter machines split their storage into a pair of 10-lb baskets you pull and rotate. A 70-lb competitor keeps it simple with one 12-lb bin. What splitting the same capacity in two actually changes day to day.",
+      "category": "Comparison",
+      "hero": "hero-double-basket-built-in-nugget-ice-makers",
+      "minutes": 15,
+      "date": "2026-12-14",
+      "featured": true
     }
   ]
 }
