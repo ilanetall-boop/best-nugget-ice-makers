@@ -680,6 +680,16 @@
       "minutes": 17,
       "date": "2026-12-16",
       "featured": true
+    },
+    {
+      "slug": "r290-refrigerant-nugget-ice-makers",
+      "title": "R290 Refrigerant: The Compressor Detail Only One Brand Bothers to State",
+      "description": "A 100-lb undercounter machine names its refrigerant gas outright. Two competitors in a similar price and capacity range never mention what's inside the compressor at all. Why that one line matters more than it sounds.",
+      "category": "Honest take",
+      "hero": "hero-r290-refrigerant-nugget-ice-makers",
+      "minutes": 13,
+      "date": "2026-12-17",
+      "featured": true
     }
   ]
 }
