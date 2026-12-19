@@ -700,6 +700,16 @@
       "minutes": 16,
       "date": "2026-12-18",
       "featured": true
+    },
+    {
+      "slug": "ge-opal-replacement-filter-vs-descaler",
+      "title": "The GE Opal's Replacement Water Filter Is Not a Descaler — Here Is the Difference",
+      "description": "GE sells a separate carbon filter for the Opal line, swapped every few months, alongside a descaling routine that is a completely different job. What each one actually removes from the water, and why skipping either one shows up differently.",
+      "category": "Buying guide",
+      "hero": "hero-ge-opal-replacement-filter-vs-descaler",
+      "minutes": 16,
+      "date": "2026-12-19",
+      "featured": true
     }
   ]
 }
