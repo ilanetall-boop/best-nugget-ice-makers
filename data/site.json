@@ -710,6 +710,16 @@
       "minutes": 16,
       "date": "2026-12-19",
       "featured": true
+    },
+    {
+      "slug": "silonn-touchscreen-ambient-light-control-panel",
+      "title": "Touchscreen and Ambient Light on a Silonn Nugget Ice Maker: What the Newest Control Panel Adds",
+      "description": "Silonn's newest model swaps a plain button for a touchscreen and a glowing ambient light strip, positioned above both its voice-controlled flagship and its basic self-clean model. What the screen and the light actually change about using the machine day to day.",
+      "category": "Honest take",
+      "hero": "hero-silonn-touchscreen-ambient-light-control-panel",
+      "minutes": 15,
+      "date": "2026-12-20",
+      "featured": true
     }
   ]
 }
