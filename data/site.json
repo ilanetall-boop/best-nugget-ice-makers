@@ -720,6 +720,16 @@
       "minutes": 15,
       "date": "2026-12-20",
       "featured": true
+    },
+    {
+      "slug": "touchless-infrared-sensing-nugget-ice-makers",
+      "title": "Touchless and Infrared-Sensing Nugget Ice Makers: Does Hands-Free Actually Help?",
+      "description": "Two newer machines trigger with an infrared sensor instead of a button, while a third still asks for one click. What hands-free sensing is actually solving, and whether it changes anything about the ice itself.",
+      "category": "Honest take",
+      "hero": "hero-touchless-infrared-sensing-nugget-ice-makers",
+      "minutes": 15,
+      "date": "2026-12-21",
+      "featured": true
     }
   ]
 }
