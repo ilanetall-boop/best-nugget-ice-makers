@@ -773,6 +773,16 @@
       "minutes": 13,
       "date": "2026-12-25",
       "featured": true
+    },
+    {
+      "slug": "flake-ice-pebble-ice-and-nugget-ice-are-they-the-same",
+      "title": "Flake Ice, Pebble Ice and Nugget Ice: Are They the Same Thing?",
+      "description": "\"Pebble ice\" is usually just another name for nugget ice on these listings. \"Flake ice\" is a genuinely different, drier form this catalog doesn't sell.",
+      "category": "Guide",
+      "hero": "hero-flake-ice-pebble-ice-and-nugget-ice-are-they-the-same",
+      "minutes": 11,
+      "date": "2026-12-26",
+      "featured": true
     }
   ]
 }
