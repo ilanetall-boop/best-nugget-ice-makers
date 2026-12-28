@@ -793,6 +793,16 @@
       "minutes": 14,
       "date": "2026-12-27",
       "featured": true
+    },
+    {
+      "slug": "80-lbs-a-day-undercounter-bin-sizes-compared",
+      "title": "The 80-Lbs-a-Day Tier: Three Undercounter Machines, Three Different Bin Sizes",
+      "description": "Three undercounter machines all state exactly 80 lbs a day, yet their storage bins differ noticeably from one another. What the gap in reserve capacity actually changes once the daily number is held equal.",
+      "category": "Comparison",
+      "hero": "hero-80-lbs-a-day-undercounter-bin-sizes-compared",
+      "minutes": 14,
+      "date": "2026-12-28",
+      "featured": true
     }
   ]
 }
