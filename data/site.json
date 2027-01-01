@@ -833,6 +833,16 @@
       "minutes": 14,
       "date": "2026-12-31",
       "featured": true
+    },
+    {
+      "slug": "frigidaires-least-known-26lb-nugget-ice-maker",
+      "title": "Frigidaire's Least-Known Nugget Ice Maker Makes Only 26 Lbs a Day",
+      "description": "Alongside its two better-known 33-lb and 44-lb machines, Frigidaire also sells a smaller 26-lb model that barely shows up in search. What the brand's quietest listing leaves out compared to its own better-known machines, and to another unfamiliar brand nearby in output.",
+      "category": "Honest take",
+      "hero": "hero-frigidaires-least-known-26lb-nugget-ice-maker",
+      "minutes": 16,
+      "date": "2027-01-01",
+      "featured": true
     }
   ]
 }
